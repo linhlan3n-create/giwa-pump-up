@@ -20,7 +20,7 @@ export default function Home() {
               <a href="/" className="text-white">Home</a>
               <a href="/create" className="hover:text-white">Create Token</a>
               <a href="/trade" className="hover:text-white">Trade · Graduate</a>
-              <a href="#" className="hover:text-white">My Page</a>
+             <a href="/my" className="hover:text-white">My Page</a>
             </nav>
           </div>
           <ConnectButton />
